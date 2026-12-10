@@ -431,5 +431,12 @@ public static class YarnSpinnerFunctions
         }
 
     }
-
+    
+    [YarnCommand("Play_FMOD_OneShot")]
+    public static void PlayFMODOneShot(string ItemName) 
+    {
+        GameObject item = FindGameObject(ItemName);
+        FMODEventScript AudioPlayer = item.GetComponent<FMODEventScript>();
+        AudioPlayer.Activate();
+    }
 }
