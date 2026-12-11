@@ -1,3 +1,7 @@
+# DEPRECATED / ARCHIVED
+
+This repository has been deprecated and archived. If you want to follow the new developments of the One Framework, use this[https://github.com/acdh2/TheOneFramework] repository, maintained by Bram den Hond [https://github.com/acdh2], the original developer of the One Framework.
+
 # TheOneFramework
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/b0cec982-0a87-4351-ac8f-25f8bcdb1448">
