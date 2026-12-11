@@ -50,7 +50,7 @@ public class HUDValueUpdate : MonoBehaviour
                 originalText = lastKnownText;
             }
 
-            targetText.text = UpdateValuesInString(originalText);
+            targetText.SetText(UpdateValuesInString(originalText));
             lastKnownText = targetText.text;
         }
     }
